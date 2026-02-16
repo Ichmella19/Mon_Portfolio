@@ -5,7 +5,13 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
     server: {
-    host: true,
+    host: true, // ✅ Écoute sur toutes les interfaces
     port: 5173,
+    allowedHosts: [
+      'mon-portfolio-sruy.onrender.com', // ✅ Votre domaine Render
+      '.onrender.com', // ✅ Tous les sous-domaines Render
+    ],
+    // ✅ Optionnel : Configuration CORS si nécessaire
+    cors: true,
   },
 })
