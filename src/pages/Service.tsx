@@ -19,10 +19,10 @@ const Service =()=>{
 const allProjects: Project[] = [
   {
     id: 1,
-    title: "Plateforme de Streaming",
+    title: "MentisCare",
     description:
-      "Nouvelle plateforme de streaming offrant une interface moderne et une navigation plus fluide.",
-    image: "/projet/straming.png",
+      "Plateforme d'appui et de suivi des personnes en détresse mentale:Cas du centre Saint Camille de Tokan",
+    image: "/public/projet/mentiscare.PNG",
     video: "/projet/streaming.mp4",
     tags: [
       { label: "Web Design", color: "bg-blue-100 text-blue-800" },
@@ -31,10 +31,10 @@ const allProjects: Project[] = [
   },
   {
     id: 2,
-    title: "Site Vitrine ",
+    title: "CampTrack ",
     description:
-      "Application moderne pour gérer vos services et automatiser vos processus.",
-    image: "/projet/service.png",
+      "Application moderne et intelligente pour la gestion des campagnes tricycles de Réseau Pub.",
+    image: "/public/projet/camptrack.PNG",
     video: "/projet/service.webm",
     tags: [
       { label: "Automatisation", color: "bg-yellow-100 text-yellow-800" },
@@ -43,10 +43,10 @@ const allProjects: Project[] = [
   },
   {
     id: 3,
-    title: "Plateforme de donation",
+    title: "MindCare",
     description:
-      "Custom e-commerce solution with integrated payment processing and inventory management.",
-    image: "/projet/donation.png",
+      "Plateforme web de bien-être mentale permettant de mieux comprendre les   émotions et retrouver l'équilibre..",
+    image: "/public/projet/mindcare.PNG",
     video: "/projet/donation.webm",
     tags: [
       { label: "E-commerce", color: "bg-red-100 text-red-800" },
@@ -55,25 +55,25 @@ const allProjects: Project[] = [
   },
   {
     id: 4,
-    title: "Dashboard Admin",
-    description: "Description courte du projet 4",
-    image: "/projet/projet4.png",
+    title: "Link-o",
+    description: "Appliation de racourssisseur de liens url",
+    image: "/public/projet/linko.PNG",
     video: "/projet/dashboard.webm",
     tags: [{ label: "Tag1", color: "bg-pink-100 text-pink-800" }],
   },
   {
     id: 5,
-    title: "Plateforme de streaming d'animés",
-    description: "Plateforme de streaming d'animés",
-    image: "/projet/projet5.png",
+    title: "Basketelite",
+    description: "Plateforme de gestion de club de basketball",
+    image: "/public/projet/baskettball.PNG",
     video: "/projet/anime.webm",
     tags: [{ label: "Tag2", color: "bg-teal-100 text-teal-800" }],
   },
   {
     id: 6,
-    title: "Plateforme d'auto-ecole",
-    description: "Plateforme d'auto-ecole",
-    image: "/projet/projet6.png",
+    title: "Agency website",
+    description: "Site web pour une agence de marketing digital",
+    image: "/public/projet/website.PNG",
     video: "/projet/autoecole.webm",
     tags: [{ label: "Tag3", color: "bg-orange-100 text-orange-800" }],
   },

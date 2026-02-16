@@ -107,7 +107,7 @@ const Contact=()=>{
             </svg>
             <div className="text-white">
                 <h2 className=" text-2xl font-bold font-lobster">Contact Téléphonique</h2>
-                <p className="text-sm mt-3 font-lobster">(+229) 0167138020</p>
+                <p className="text-sm mt-3 font-lobster">(+229) 0157512306</p>
             </div>
         </div><span className="hidden lg:inline-block h-28 w-[1px]  bg-[#C0B7E8] "></span>
         <div className="hidden  lg:flex flex-1 gap-4 lg:gap-6"><svg width="55" height="45" viewBox="0 0 55 45" fill="none"
@@ -118,7 +118,7 @@ const Contact=()=>{
             </svg>
             <div className="text-white">
                 <h2 className=" text-2xl font-bold font-lobster">Écrivez-Moi</h2>
-                <p className="text-sm mt-3 font-lobster">atinkpahoundn@gmail.com</p>
+                <p className="text-sm mt-3 font-lobster">ichmellatognide@gmail.com</p>
             </div>
         </div>
     </div>
@@ -143,8 +143,7 @@ const Contact=()=>{
           <span className="text-xl text-gray-400"><img className="w-8" src="/telephon.gif" alt="téléphone" /></span>
           <div>
             <p className="font-semibold font-lobster">Phone:</p>
-            <p className="text-gray-400 font-lobster">+229 0160507982</p>
-            <p className="text-gray-400 font-lobster">+229 0145222222</p>
+            <p className="text-gray-400 font-lobster">+229 0157512306</p>
           </div>
         </div>
 
@@ -152,8 +151,7 @@ const Contact=()=>{
           <span className="text-xl text-gray-400"><img className="w-8" src="/email.gif" alt="email" /></span>
           <div>
             <p className="font-semibold">Email:</p>
-            <p className="text-gray-400">d342934@gmail.com.com</p>
-            <p className="text-gray-400">eatinkpahound@gmail.com</p>
+            <p className="text-gray-400">ichmellatognide@gmail.com</p>
           </div>
         </div>
       </div>

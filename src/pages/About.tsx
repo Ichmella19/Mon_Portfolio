@@ -1,4 +1,6 @@
 import { Link } from "react-router-dom"
+import { IoCodeSlashOutline } from "react-icons/io5";
+
 
 const About =()=>{
 
@@ -50,7 +52,7 @@ const About =()=>{
                     
                     <h1 className="text-4xl md:text-6xl font-bold text-white leading-tight font-lobster">
                         <span className="bg-clip-text text-transparent bg-gradient-to-r from-white to-purple-200">
-                        Salut, moi c’est Ellcy 👋
+                        Salut, moi c’est Elcy Ichmella👋
                         </span>
                         <br />
                         <span className="inline-block bg-clip-text text-transparent bg-gradient-to-r from-yellow-300 to-pink-300 animate-float">
@@ -64,9 +66,15 @@ const About =()=>{
                     </p>
                     
                     <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-4">
-                        <button className="group px-8 py-3 bg-white rounded-full font-medium text-purple-700 hover:bg-opacity-90 transform transition-all duration-300 hover:scale-105 shadow-lg hover:shadow-xl">
-                        <span className="relative z-10 font-lobster">Voir mon CV</span>
-                        </button>
+                        <a
+  href="/public/"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="group px-8 py-3 bg-white rounded-full font-medium text-purple-700 hover:bg-opacity-90 transform transition-all duration-300 hover:scale-105 shadow-lg hover:shadow-xl inline-block"
+>
+  <span className="relative z-10 font-lobster">Voir mon CV</span>
+</a>
+
                         
                         <Link to='/realisation' className="group px-8 py-3 border-2 border-white border-opacity-50 rounded-full font-medium text-white hover:bg-white hover:bg-opacity-10 transition-all duration-300">
                         <span className="flex items-center justify-center gap-2 font-lobster">
@@ -148,7 +156,7 @@ const About =()=>{
         {/* 1 */}
         <div className="flex sm:gap-4 gap-1">
           <span>
-            <ion-icon className="sm:text-5xl text-3xl text-green-400 dark:text-green-600" name="code-slash-outline"></ion-icon>
+<IoCodeSlashOutline className="sm:text-5xl text-3xl text-green-400 dark:text-green-600" />
           </span>
           <div className="flex flex-col gap-2">
             <h3 className="text-xl font-semibold text-white dark:text-black font-lobster">Développement Web</h3>
@@ -184,18 +192,7 @@ const About =()=>{
           </div>
         </div>
 
-        {/* 4 */}
-        <div className="flex sm:gap-4 gap-2">
-          <span>
-            <ion-icon className="sm:text-5xl text-3xl text-green-400 dark:text-green-600" name="phone-portrait-outline"></ion-icon>
-          </span>
-          <div className="flex flex-col gap-2">
-            <h3 className="text-xl font-semibold text-white dark:text-black font-lobster">Développement Mobile</h3>
-            <p className="text-gray-400 dark:text-gray-700 font-semibold">
-              Conception et développement d’applications mobiles pour iOS et Android, offrant performance et expérience optimale.
-            </p>
-          </div>
-        </div>
+       
 
         {/* 5 */}
         <div className="flex sm:gap-4 gap-2">
