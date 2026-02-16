@@ -1,5 +1,11 @@
 import { Link } from "react-router-dom"
-import { IoCodeSlashOutline } from "react-icons/io5";
+import {
+  IoCodeSlashOutline,
+  IoBrowsersOutline,
+  IoArchiveOutline,
+  IoBagCheckOutline,
+  IoSwapHorizontalOutline
+} from "react-icons/io5";
 
 
 const About =()=>{
@@ -169,7 +175,7 @@ const About =()=>{
         {/* 2 */}
         <div className="flex sm:gap-4 gap-2">
           <span>
-            <ion-icon className="sm:text-5xl text-3xl text-green-400 dark:text-green-600" name="browsers-outline"></ion-icon>
+            <IoBrowsersOutline className="sm:text-5xl text-3xl text-green-400 dark:text-green-600" />
           </span>
           <div className="flex flex-col gap-2">
             <h3 className="text-xl font-semibold text-white dark:text-black font-lobster">Design UI/UX</h3>
@@ -182,7 +188,7 @@ const About =()=>{
         {/* 3 */}
         <div className="flex sm:gap-4 gap-2">
           <span>
-            <ion-icon className="sm:text-5xl text-3xl text-green-400 dark:text-green-600" name="archive-outline"></ion-icon>
+            <IoArchiveOutline className="sm:text-5xl text-3xl text-green-400 dark:text-green-600" />
           </span>
           <div className="flex flex-col gap-2">
             <h3 className="text-xl font-semibold text-white dark:text-black font-lobster">Solutions CMS sur mesure</h3>
@@ -197,7 +203,7 @@ const About =()=>{
         {/* 5 */}
         <div className="flex sm:gap-4 gap-2">
           <span>
-            <ion-icon className="sm:text-5xl text-3xl text-green-400 dark:text-green-600" name="bag-check-outline"></ion-icon>
+            <IoBagCheckOutline className="sm:text-5xl text-3xl text-green-400 dark:text-green-600" />
           </span>
           <div className="flex flex-col gap-2">
             <h3 className="text-xl font-semibold text-white dark:text-black font-lobster">Développement E-commerce</h3>
@@ -210,7 +216,7 @@ const About =()=>{
         {/* 6 */}
         <div className="flex sm:gap-4 gap-2">
           <span>
-            <ion-icon className="sm:text-5xl text-3xl text-green-400 dark:text-green-600" name="swap-horizontal-outline"></ion-icon>
+            <IoSwapHorizontalOutline className="sm:text-5xl text-3xl text-green-400 dark:text-green-600" />
           </span>
           <div className="flex flex-col gap-2">
             <h3 className="text-xl font-semibold text-white dark:text-black font-lobster" >Intégration d’APIs</h3>

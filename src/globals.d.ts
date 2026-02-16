@@ -1,5 +1,10 @@
 declare namespace JSX {
   interface IntrinsicElements {
-    'ion-icon': any;
+    "ion-icon": React.DetailedHTMLProps<
+      React.HTMLAttributes<HTMLElement>,
+      HTMLElement
+    > & {
+      name?: string;
+    };
   }
 }
