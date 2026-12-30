@@ -2,7 +2,6 @@ import { useState } from "react";
 const Service =()=>{
     const [visibleCount, setVisibleCount] = useState(3);
     const [openId, setOpenId] = useState<number | null>(null);
-    const [play, setPlay] = useState(false);
 
       
 
@@ -12,7 +11,7 @@ const Service =()=>{
   title: string;
   description: string;
   image: string;
-  video: string;
+  link?: string; // si présent, "Jeter un œil" ouvre l'application dans un nouvel onglet
   tags: { label: string; color: string }[];
 }
 
@@ -22,8 +21,7 @@ const allProjects: Project[] = [
     title: "MentisCare",
     description:
       "Plateforme d'appui et de suivi des personnes en détresse mentale:Cas du centre Saint Camille de Tokan",
-    image: "/public/projet/mentiscare.PNG",
-    video: "/projet/streaming.mp4",
+    image: "/projet/mentiscare.PNG",
     tags: [
       { label: "Web Design", color: "bg-blue-100 text-blue-800" },
       { label: "UX", color: "bg-green-100 text-green-800" },
@@ -34,11 +32,35 @@ const allProjects: Project[] = [
     title: "CampTrack ",
     description:
       "Application moderne et intelligente pour la gestion des campagnes tricycles de Réseau Pub.",
-    image: "/public/projet/camptrack.PNG",
-    video: "/projet/service.webm",
+    image: "/projet/camptrack.PNG",
+    link: "https://camptrack.reseaupub.com/",
     tags: [
       { label: "Automatisation", color: "bg-yellow-100 text-yellow-800" },
       { label: "Backend", color: "bg-purple-100 text-purple-800" },
+    ],
+  },
+  {
+    id: 7,
+    title: "Kpoda",
+    description:
+      "Application web de suivi de factures et de rappels d'échéances, s'adressant surtout aux particuliers et petits commerçants, pour l'électricité, l'eau, le loyer, internet, la scolarité ou une tontine.",
+    image: "/projet/kpoda.png",
+    link: "https://kpoda.vercel.app",
+    tags: [
+      { label: "Factures", color: "bg-green-100 text-green-800" },
+      { label: "Rappels", color: "bg-orange-100 text-orange-800" },
+    ],
+  },
+  {
+    id: 8,
+    title: "EquiTrack",
+    description:
+      "Application web de gestion des équipements : suivi du parc matériel, emprunts et retours, scan de QR code et accès sécurisé par rôle. Elle est connectée à CampTrack via une API.",
+    image: "/projet/equitrack.png",
+    link: "https://equitrack.reseaupub.com",
+    tags: [
+      { label: "Gestion d'équipements", color: "bg-red-100 text-red-800" },
+      { label: "API", color: "bg-indigo-100 text-indigo-800" },
     ],
   },
   {
@@ -46,8 +68,7 @@ const allProjects: Project[] = [
     title: "MindCare",
     description:
       "Plateforme web de bien-être mentale permettant de mieux comprendre les   émotions et retrouver l'équilibre..",
-    image: "/public/projet/mindcare.PNG",
-    video: "/projet/donation.webm",
+    image: "/projet/mindcare.PNG",
     tags: [
       { label: "E-commerce", color: "bg-red-100 text-red-800" },
       { label: "Payment Gateway", color: "bg-indigo-100 text-indigo-800" },
@@ -55,39 +76,38 @@ const allProjects: Project[] = [
   },
   {
     id: 4,
-    title: "Link-o",
-    description: "Appliation de racourssisseur de liens url",
-    image: "/public/projet/linko.PNG",
-    video: "/projet/dashboard.webm",
-    tags: [{ label: "Tag1", color: "bg-pink-100 text-pink-800" }],
+    title: "Link-O",
+    description: "Application de raccourcissement d’URL",
+    image: "/projet/linko.PNG",
+    link: "https://link-o-five.vercel.app/",
+    tags: [{ label: "Outil web", color: "bg-pink-100 text-pink-800" }],
   },
   {
     id: 5,
     title: "Basketelite",
     description: "Plateforme de gestion de club de basketball",
-    image: "/public/projet/baskettball.PNG",
-    video: "/projet/anime.webm",
-    tags: [{ label: "Tag2", color: "bg-teal-100 text-teal-800" }],
+    image: "/projet/baskettball.PNG",
+    link: "https://basketball-zeta.vercel.app",
+    tags: [{ label: "Sport", color: "bg-teal-100 text-teal-800" }],
   },
   {
     id: 6,
     title: "Agency website",
     description: "Site web pour une agence de marketing digital",
-    image: "/public/projet/website.PNG",
-    video: "/projet/autoecole.webm",
-    tags: [{ label: "Tag3", color: "bg-orange-100 text-orange-800" }],
+    image: "/projet/website.PNG",
+    tags: [{ label: "Site vitrine", color: "bg-orange-100 text-orange-800" }],
   },
 
 ];
 const visibleProjects = allProjects.slice(0, visibleCount);
     return(
-            <div className="bg-black">
+            <div className="bg-white dark:bg-black">
                 <section className="px-4 py-12 mt-20 sm:px-6 lg:px-8">
                     <div className="mx-auto max-w-7xl">
                     {/* <!-- Section Header --> */}
                     <div className="mb-12 text-center">
-                        <h2 className="text-3xl font-extrabold text-white sm:text-4xl font-lobster">Mes Réalisations</h2>
-                        <p className="mx-auto mt-3 max-w-2xl text-xl text-gray-300 sm:mt-4 font-lobster">Découvrez quelques-uns de nos travaux et études de cas récents.</p>
+                        <h2 className="text-3xl font-extrabold text-gray-900 dark:text-white sm:text-4xl font-lobster">Mes Réalisations</h2>
+                        <p className="mx-auto mt-3 max-w-2xl text-xl text-gray-600 dark:text-gray-300 sm:mt-4 font-lobster">Découvrez quelques-uns de nos travaux et études de cas récents.</p>
                     </div>
 
                     {/* <!-- Projects Grid --> */}
@@ -95,8 +115,8 @@ const visibleProjects = allProjects.slice(0, visibleCount);
                      {visibleProjects.map((project) => (
                         <div key={project.id} className="relative">
                             {/* --- CARD --- */}
-                            <div className="overflow-hidden rounded-lg bg-white shadow-md transition-transform duration-300 hover:scale-105 cursor-pointer">
-                            <div className="h-48 overflow-hidden bg-gray-200">
+                            <div className="overflow-hidden rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 shadow-md transition-transform duration-300 hover:scale-105 cursor-pointer">
+                            <div className="h-48 overflow-hidden bg-gray-200 dark:bg-gray-800">
                                 <img
                                 src={project.image}
                                 alt={project.title}
@@ -104,8 +124,8 @@ const visibleProjects = allProjects.slice(0, visibleCount);
                                 />
                             </div>
                             <div className="p-6">
-                                <h3 className="text-xl font-semibold text-gray-900">{project.title}</h3>
-                                <p className="mt-2 text-gray-600">{project.description}</p>
+                                <h3 className="text-xl font-semibold text-gray-900 dark:text-white">{project.title}</h3>
+                                <p className="mt-2 text-gray-600 dark:text-gray-400">{project.description}</p>
 
                                 {/* TAGS */}
                                 <div className="mt-4 flex flex-wrap gap-2">
@@ -122,12 +142,14 @@ const visibleProjects = allProjects.slice(0, visibleCount);
                                 {/* BOUTON */}
                                 <a
                                 onClick={(e) => {
+                                    if (project.link) return;
                                     e.preventDefault();
                                     setOpenId(project.id);
-                                    setPlay(false);
                                 }}
-                                href="#"
-                                className="mt-4 inline-flex items-center text-blue-600 hover:text-blue-800"
+                                href={project.link ?? "#"}
+                                target={project.link ? "_blank" : undefined}
+                                rel={project.link ? "noopener noreferrer" : undefined}
+                                className="mt-4 inline-flex items-center text-blue-600 hover:text-blue-800 dark:text-blue-400 dark:hover:text-blue-300"
                                 >
                                 Jeter un œil
                                 <svg
@@ -149,13 +171,12 @@ const visibleProjects = allProjects.slice(0, visibleCount);
                             {/* --- MODAL --- */}
                             {openId === project.id && (
                             <div className="fixed inset-0 z-50 flex items-center justify-center backdrop-blur-sm">
-                                <div className="animate-zoomIn relative w-[90%] max-w-lg rounded-2xl bg-white shadow-lg p-4">
+                                <div className="animate-zoomIn relative w-[90%] max-w-lg rounded-2xl bg-white dark:bg-gray-900 shadow-lg p-4">
                                 {/* Bouton fermer */}
                                 <button
-                                    className="absolute top-2 right-2 text-gray-600 hover:text-red-500"
+                                    className="absolute top-2 right-2 text-gray-600 hover:text-red-500 dark:text-gray-300 dark:hover:text-red-500"
                                     onClick={() => {
                                     setOpenId(null);
-                                    setPlay(false);
                                     }}
                                 >
                                     ✕
@@ -164,23 +185,13 @@ const visibleProjects = allProjects.slice(0, visibleCount);
                                 {/* Contenu du modal */}
                                 <div className="flex flex-col items-center gap-4">
                                     <div className="relative w-full aspect-video bg-black rounded-lg flex items-center justify-center">
-                                    {!play ? (
-                                        <button
-                                        onClick={() => setPlay(true)}
-                                        className="flex h-16 w-16 items-center justify-center rounded-full bg-blue-600 text-white shadow-lg hover:scale-110 transition-transform"
-                                        >
-                                        ▶
-                                        </button>
-                                    ) : (
-                                        <video
-                                        src={project.video}
-                                        autoPlay
-                                        controls
-                                        className="w-full h-full object-cover"
+                                    <img
+                                        src={project.image}
+                                        alt={project.title}
+                                        className="w-full h-full object-contain"
                                         />
-                                    )}
                                     </div>
-                                    <p className="text-center text-gray-700">Aperçu de {project.title}</p>
+                                    <p className="text-center text-gray-700 dark:text-gray-300">Aperçu de {project.title}</p>
                                 </div>
                                 </div>
                             </div>

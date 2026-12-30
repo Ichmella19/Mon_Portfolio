@@ -3,7 +3,7 @@
 const Footer =()=>{
 
     return (
-<div className="bg-black pt-9 w-full">
+<div className="bg-white dark:bg-black pt-9 w-full">
     <div className="mx-auto w-full max-w-[1166px] px-4 xl:px-0">
       <ul className="flex justify-center mt-5 space-x-5">
         <li>
@@ -12,7 +12,7 @@ const Footer =()=>{
 "
   target="_blank"
   rel="noopener noreferrer"
-  className="text-gray-500 hover:text-white"
+  className="text-gray-500 hover:text-gray-900 dark:hover:text-white"
   aria-label="GitHub"
 >
                <svg className="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -27,7 +27,7 @@ const Footer =()=>{
   href="https://www.linkedin.com/in/ichmella-tognide-20a3b62b5"
   target="_blank"
   rel="noopener noreferrer"
-  className="text-gray-500 hover:text-white"
+  className="text-gray-500 hover:text-gray-900 dark:hover:text-white"
   aria-label="LinkedIn"
 >
             <svg className="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" >
@@ -39,7 +39,7 @@ const Footer =()=>{
       <li>
   <a 
     href="mailto:ichmella.tognide@gmail.com"
-    className="text-gray-500 hover:text-white"
+    className="text-gray-500 hover:text-gray-900 dark:hover:text-white"
     aria-label="Email"
   >
     <svg 
@@ -55,9 +55,9 @@ const Footer =()=>{
 
   
     </ul>
-      <hr className="mt-[30px] text-white" />
+      <hr className="mt-[30px] border-gray-300 dark:border-gray-200" />
       <div className="flex items-center justify-center pb-8 pt-[9px] md:py-8">
-        <p className="text-[10px] font-normal text-white md:text-[12px]">
+        <p className="text-[10px] font-normal text-gray-900 dark:text-white md:text-[12px]">
             © {new Date().getFullYear()} Elcy Tognide — Tous droits réservés.  
               Créé avec React.js et Tailwind CSS .
               

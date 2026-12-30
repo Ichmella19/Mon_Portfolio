@@ -3,13 +3,14 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useNavigate } from "react-router-dom";
 import { NavLink } from "react-router-dom";
+import ThemeToggle from "./ThemeToggle";
 
 const MenuBar = () => {
   const [isOpen, setOpen] = useState(false);
    const navigate = useNavigate();
 
   return (
-    <nav className="bg-black  fixed w-full z-50 top-0 start-0 border-b border-black dark:border-gray-600 font-lobster">
+    <nav className="bg-white dark:bg-black fixed w-full z-50 top-0 start-0 border-b border-gray-200 dark:border-gray-800 font-lobster">
       <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
         {/* Logo */}
         <Link to="/home" className="flex items-center space-x-3 rtl:space-x-reverse">
@@ -22,7 +23,8 @@ const MenuBar = () => {
         </Link>
 
         {/* Boutons à droite */}
-        <div className="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+        <div className="flex items-center gap-3 md:order-2">
+          <ThemeToggle />
           <button
             type="button"
             onClick={() => navigate("/contact")}
@@ -67,15 +69,15 @@ const MenuBar = () => {
           ${isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"} 
           md:max-h-none md:opacity-100`}
         >
-           <ul className="flex flex-col p-4 md:p-0 mt-4 font-medium border border-gray-100 rounded-lg md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+           <ul className="flex flex-col p-4 md:p-0 mt-4 font-medium border border-gray-100 rounded-lg md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 dark:bg-gray-800 md:dark:bg-transparent dark:border-gray-700">
             <li>
               <NavLink
                 to="/home"
                 className={({ isActive }) =>
                   `block py-2 px-3 rounded-sm md:p-0 ${
                     isActive
-                      ? "text-white bg-blue-700 md:text-blue-700 md:bg-transparent md:dark:text-blue-500"
-                      : "text-white hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 dark:text-white dark:hover:bg-gray-700 md:dark:hover:bg-transparent"
+                      ? "text-white bg-blue-700 md:text-blue-700 md:bg-transparent dark:md:text-blue-500"
+                      : "text-gray-900 hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 dark:text-white dark:hover:bg-gray-700 dark:md:hover:bg-transparent dark:md:hover:text-blue-500"
                   }`
                 }
               >
@@ -89,8 +91,8 @@ const MenuBar = () => {
                 className={({ isActive }) =>
                   `block py-2 px-3 rounded-sm md:p-0 ${
                     isActive
-                      ? "text-white bg-blue-700 md:text-blue-700 md:bg-transparent md:dark:text-blue-500"
-                      : "text-white hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 dark:text-white dark:hover:bg-gray-700 md:dark:hover:bg-transparent"
+                      ? "text-white bg-blue-700 md:text-blue-700 md:bg-transparent dark:md:text-blue-500"
+                      : "text-gray-900 hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 dark:text-white dark:hover:bg-gray-700 dark:md:hover:bg-transparent dark:md:hover:text-blue-500"
                   }`
                 }
               >
@@ -104,8 +106,8 @@ const MenuBar = () => {
                 className={({ isActive }) =>
                   `block py-2 px-3 rounded-sm md:p-0 ${
                     isActive
-                      ? "text-white bg-blue-700 md:text-blue-700 md:bg-transparent md:dark:text-blue-500"
-                      : "text-white hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 dark:text-white dark:hover:bg-gray-700 md:dark:hover:bg-transparent"
+                      ? "text-white bg-blue-700 md:text-blue-700 md:bg-transparent dark:md:text-blue-500"
+                      : "text-gray-900 hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 dark:text-white dark:hover:bg-gray-700 dark:md:hover:bg-transparent dark:md:hover:text-blue-500"
                   }`
                 }
               >
